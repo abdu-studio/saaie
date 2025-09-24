@@ -1,0 +1,60 @@
+@font-face {
+   font-family: "The Year of Handicrafts SemBd";
+   src: url("fonts/The Year of Handicrafts SemBd.eot") format("embedded-opentype"), url("fonts/The Year of Handicrafts SemBd.otf") format("opentype"), url("fonts/The Year of Handicrafts SemBd.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "The Year of Handicrafts";
+   src: url("fonts/The Year of Handicrafts Bold.eot") format("embedded-opentype"), url("fonts/The Year of Handicrafts Bold.otf") format("opentype"), url("fonts/The Year of Handicrafts Bold.woff") format("woff");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "The Year of Handicrafts";
+   src: url("fonts/The Year of Handicrafts Regular.eot") format("embedded-opentype"), url("fonts/The Year of Handicrafts Regular.otf") format("opentype"), url("fonts/The Year of Handicrafts Regular.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Bebas Neue Bold";
+   src: url("fonts/BebasNeueBold.eot") format("embedded-opentype"), url("fonts/BebasNeueBold.otf") format("opentype"), url("fonts/BebasNeueBold.woff") format("woff");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat.eot") format("embedded-opentype"), url("fonts/Montserrat.otf") format("opentype"), url("fonts/Montserrat.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat-Black.eot") format("embedded-opentype"), url("fonts/Montserrat-Black.otf") format("opentype"), url("fonts/Montserrat-Black.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat-Light.eot") format("embedded-opentype"), url("fonts/Montserrat-Light.otf") format("opentype"), url("fonts/Montserrat-Light.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat-Bold.eot") format("embedded-opentype"), url("fonts/Montserrat-Bold.ttf") format("truetype"), url("fonts/Montserrat-Bold.woff") format("woff"), url("fonts/Montserrat-Bold.svg") format("svg");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat-Regular.eot") format("embedded-opentype"), url("fonts/Montserrat-Regular.ttf") format("truetype"), url("fonts/Montserrat-Regular.woff") format("woff"), url("fonts/Montserrat-Regular.svg") format("svg");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "The Year of Handicrafts Black";
+   src: url("fonts/The Year of Handicrafts Black.eot") format("embedded-opentype"), url("fonts/The Year of Handicrafts Black.otf") format("opentype"), url("fonts/The Year of Handicrafts Black.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
